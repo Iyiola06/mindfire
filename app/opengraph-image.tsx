@@ -9,7 +9,6 @@ import { SITE } from '@/lib/seo'
  * override it with their own photograph, which is a stronger card when one
  * exists.
  */
-export const runtime = 'edge'
 export const alt = `${SITE.name}: premium property in Abuja`
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'

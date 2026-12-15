@@ -41,3 +41,8 @@ prisma/migrations/dev.db*
 
 # Per-machine Claude Code permissions. launch.json is shared; this is not.
 .claude/settings.local.json
+
+# Cloudflare
+.open-next/
+.wrangler/
+.dev.vars
